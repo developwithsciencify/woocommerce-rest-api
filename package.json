@@ -1,0 +1,21 @@
+{
+  "name": "woocommerce-rest-api",
+  "version": "1.1.0",
+  "description": "Reusable WooCommerce REST API SDK for products, orders, customers, coupons, and store operations.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "src"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": "developwithsciencify/woocommerce-rest-api",
+  "dependencies": {
+    "axios": "^1.9.0",
+    "oauth-1.0a": "^2.2.6",
+    "zod": "^3.23.8"
+  },
+  "keywords": ["woocommerce", "wordpress", "ecommerce", "api", "products", "orders"],
+  "license": "MIT"
+}
